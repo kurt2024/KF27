@@ -1,0 +1,10 @@
+{
+  "id": "com.kurt27.kurtvision_ai_pro__lbgtp7m",
+  "version": "1.4.0",
+  "vendor": "Kurt27 Studio",
+  "type": "web",
+  "main": "index.html",
+  "title": "KurtVision AI Pro - Sesli Canlı",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png"
+}
